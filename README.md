@@ -127,5 +127,11 @@ npm run dev
 * **Stabilitas:** Optimasi query menggunakan `ORDER BY` tetap (Fixed Ordering) agar data grafik dan rekomendasi tidak berubah-ubah saat halaman dimuat ulang.
 * **User Experience:** Dilengkapi penanganan *state loading* (Spinner) dan notifikasi error yang informatif bagi pengguna.
 
+## 👨‍💻 Dikembangkan Oleh
+- **Ali Hizqil Syauqani** — Frontend Developer  
+- **Reyhan Agra Syihab** — Backend Developer  
+
 ---
-© 2025 **SipDana Team**. Dikembangkan untuk Proyek Mata Kuliah Implementasi dan Pengujian Perangkat Lunak (IPPL).
+
+© 2025 **SipDana Team**  
+Dikembangkan sebagai bagian dari proyek Mata Kuliah *Implementasi dan Pengujian Perangkat Lunak*.
